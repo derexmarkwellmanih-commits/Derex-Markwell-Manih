@@ -14,7 +14,6 @@ Business and Data Analytics.
 - Excel
 - SQL
 - Power BI
-- Python and Pandas
 
 ## Current projects
 - SQL Data Analytics Practice
